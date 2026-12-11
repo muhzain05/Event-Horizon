@@ -15,8 +15,8 @@
     "ci": "npm test && node scripts/gen-tweaks-doc.js --check && npm audit --omit=dev --audit-level=low && npm audit --audit-level=high"
   },
   "devDependencies": {
-    "@fontsource/inter": "^5.3.0",
-    "@fontsource/orbitron": "^5.3.0",
+    "@fontsource/inter": "^5.3.1",
+    "@fontsource/orbitron": "^5.3.1",
     "electron": "^45.2.3",
     "electron-builder": "^26.18.0"
   },
